@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My AWS S3 Website</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #f4f7fb;
+      font-family: Arial, sans-serif;
+      color: #243047;
+      text-align: center;
+    }
+
+    main {
+      padding: 24px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      width: 600px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Welcome to My AWS S3 Website</h1>
+    <p>My cat image hosted on Amazon S3</p>
+    <img src="https://mybucket-535002879962-us-east-1-an.s3.us-east-1.amazonaws.com/cat.jpeg"
+      alt="Cat hosted on Amazon S3">
+  </main>
+</body>
+
+</html>
